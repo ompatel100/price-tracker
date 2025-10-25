@@ -1,0 +1,3 @@
+DB_PATH = "price_tracker.db"
+BOT_TOKEN = "<YOUR_TELEGRAM_BOT_TOKEN>"
+CHAT_ID = "<YOUR_CHAT_ID>"
